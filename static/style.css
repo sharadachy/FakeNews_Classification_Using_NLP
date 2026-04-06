@@ -1,0 +1,38 @@
+body {
+  background: #eef2f7;
+  color: #343a40;
+}
+
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.card {
+  border: none;
+  border-radius: 1.25rem;
+}
+
+.card-body {
+  background: #ffffff;
+}
+
+.result-card {
+  border: 1px solid rgba(34, 51, 84, 0.08);
+}
+
+textarea.form-control {
+  min-height: 250px;
+  border-radius: 1rem;
+}
+
+.btn-primary {
+  border-radius: 999px;
+  padding: 0.9rem 1.75rem;
+}
+
+@media (max-width: 768px) {
+  .card-body {
+    padding: 1.75rem;
+  }
+}
